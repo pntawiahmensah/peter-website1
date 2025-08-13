@@ -2,14 +2,13 @@
 title: "Teaching experience 2"
 collection: teaching
 type: "Workshop"
-permalink: /teaching/2015-spring-teaching-1
-venue: "University 1, Department"
-date: 2015-01-01
-location: "City, Country"
+permalink: /teaching/2025-spring-teaching-1
+venue: "University of Michigan"
+date: 01/2025 to 04/2025
+location: "Ann Arbor"
 ---
 
-This is a description of a teaching experience. You can use markdown like any other post.
-
+Introduction to Electronic Circuits
 Heading 1
 ======
 
